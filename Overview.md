@@ -1,4 +1,4 @@
-PdfDocumentParser is intended to extract text/images from PDF documents that have predefined graphic layout such as invoices and the like. The main approach of parsing is based on finding certain text or image fragments in page and then extracting text from rectangle whose coordinates relate to them.
+PdfDocumentParser is intended to extract text/images from PDF documents that have a predefined graphic layout - such as invoices and the like. The main approach of parsing is based on finding certain text or image fragments in page and then extracting text from rectangle whose coordinates relate to them.
 
 Within this scope PdfDocumentParser provides the following options:
 * PDF elements processing (the main way to operate with text in PdfDocumentParser);
