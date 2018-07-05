@@ -1,1 +1,1 @@
-When file names can suggest which template must be applied then yon can specify file filter in this template. It is a regex expression applied to document path. Such filter will reduce processing time hugely and should be used when possible.
+When file names can suggest which template must be applied then yon can specify file filter for this template. It is a regex expression applied to file's path. Such a filter will hugely reduce processing time and must be used when possible.
