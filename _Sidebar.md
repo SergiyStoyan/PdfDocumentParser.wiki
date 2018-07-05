@@ -1,4 +1,4 @@
-[**Overview**](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Overview)***
+[**Overview**](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Overview) ***
 [**Assumptions**](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Assumptions)
 ***
 [**Template**](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Template)
