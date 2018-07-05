@@ -1,0 +1,5 @@
+When processing documents PdfDocumentParser applies every active template to every new document to recognize a proper template. So, if you have 50 templates and 1000 files evenly distributed for templates, PdfDocumentParser will try on average 1000/2 *50 = 25,000 templates. It may take a considerable time especially with templates using OCR. You can decrease processing time by the following ways:
+* specify file filters for templates. If it can be done then the tips below are not needed;
+* always set templates that do not correspond to files to be processed right now, inactive;
+* put files which correspond to 1-10 templates only to a separate folder and make active only these templates and now process them. This way PdfDocumentParser will have to choose not among 50 templates but only 1-10 that will essentially decrease processing time. Do so for every batch of files;
+A rule of thumb would be to process files which need OCR separately and keep their templates inactive for the rest files. 
