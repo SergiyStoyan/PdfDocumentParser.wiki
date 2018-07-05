@@ -1,7 +1,5 @@
 [**Overview**](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Overview)
-
 [**Assumptions**](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Assumptions)
-
 [**Template**](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Template)
 * [Floating Anchor](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Floating-Anchor)
 * [Document Recognition Mark](https://github.com/sergeystoyan/PdfDocumentParser/wiki/Document-Recognition-Mark)
