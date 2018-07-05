@@ -1,0 +1,1 @@
+When file names can suggest which template must be applied then yon can specify file filter in this template. It is a regex expression applied to document path. Such filter will reduce processing time hugely and should be used when possible.
