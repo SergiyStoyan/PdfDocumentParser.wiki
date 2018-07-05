@@ -1,0 +1,9 @@
+Document recognition mark is a fragment of either text or image that PdfDocumentParser will look in a document. One or more such marks is used by PdfDocumentParser to detect which template corresponds to the processed document. For this reason every template should have at least one document recognition mark defined. It is obviously that such marks must be unique enough to identify the document they belong to with a high confidence. It works the following way: PdfDocumentParser finds a mark in page and compares the found content with the stored mark's content.
+
+If all marks of a template are found in one page then this template is chosen for further processing of all the pages of the whole file and no more template recognition is done. However, presence of marks is checked for every page to detect beginning of a new document.
+
+To create a document recognition mark, select a new row in the marks. Then the new mark can be defined in 3 ways:
+
+* link the mark to a floating anchor by choosing its ID and it finish on that leaving the mark itself empty. In this case, PdfDocumentParser will look for the anchor and when it is found, the document recognition mark is considered found as well;
+* select with mouse a rectangle in the page whose content is unique for this document type. E.g. for invoice it will be a company name or logo printed in the top of page. If you are sure that this mark always is located in the same position within page then no need to link the mark to a floating anchor. It this case, PdfDocumentParser will locate mark's rectangle in page and compare its content with mark's content: when they are the same then the mark is considered found;
+* otherwise, usually when parsing scanned documents, you have to link the mark to an anchor. It this case, PdfDocumentParser will find the anchor, then locate mark's rectangle relatively to the anchor and then compare its content to the stored mark's content.
